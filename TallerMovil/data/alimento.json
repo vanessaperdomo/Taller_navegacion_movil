@@ -1,0 +1,50 @@
+[
+  {
+    "nombre": "Ensalada de Pollo con Verduras",
+    "imagen": "https://www.arise-app.com/images/dishes/es/ensalada-de-pollo-con-verduras-umb15r.webp",
+    "porcion": "300 g",
+    "calorias": 320,
+    "proteinas": "28 g",
+    "carbohidratos": "15 g",
+    "grasas": "12 g",
+    "beneficios": "Alta en proteína y fibra, mantiene la saciedad por horas.",
+    "para_que_sirve": "Ideal como almuerzo ligero y nutritivo para perder peso.",
+    "perdida_peso": "Su combinación de proteína y fibra reduce el apetito y acelera el metabolismo."
+  },
+  {
+    "nombre": "Arroz Integral con Atún",
+    "imagen": "https://es.starkist.com/wp-content/uploads/2014/12/recipes_starkist_brown_rice_pilaf.jpg",
+    "porcion": "350 g",
+    "calorias": 410,
+    "proteinas": "32 g",
+    "carbohidratos": "48 g",
+    "grasas": "8 g",
+    "beneficios": "Energía sostenida y alto contenido proteico, perfecto para después del ejercicio.",
+    "para_que_sirve": "Ideal para recuperación muscular y control del peso.",
+    "perdida_peso": "El arroz integral libera energía lentamente evitando picos de azúcar que generan grasa."
+  },
+  {
+    "nombre": "Wrap de Pavo con Aguacate",
+    "imagen": "https://i.etsystatic.com/43198371/r/il/78d73a/7476924318/il_570xN.7476924318_rd9o.jpg",
+    "porcion": "280 g",
+    "calorias": 380,
+    "proteinas": "25 g",
+    "carbohidratos": "35 g",
+    "grasas": "14 g",
+    "beneficios": "Equilibrado en macronutrientes, grasas saludables y proteína magra.",
+    "para_que_sirve": "Perfecto como almuerzo o cena ligera sin sacrificar nutrientes.",
+    "perdida_peso": "Las grasas del aguacate generan saciedad y reducen el consumo calórico total."
+  },
+  {
+    "nombre": "Smoothie Bowl de Frutas",
+    "imagen": "https://hoycomemossano.com/wp-content/uploads/2016/03/Smoothie-Bowl.jpg",
+    "porcion": "250 g",
+    "calorias": 290,
+    "proteinas": "8 g",
+    "carbohidratos": "52 g",
+    "grasas": "6 g",
+    "beneficios": "Rico en antioxidantes, vitaminas y minerales esenciales.",
+    "para_que_sirve": "Ideal como desayuno energético y nutritivo para empezar el día.",
+    "perdida_peso": "Sus antioxidantes mejoran el metabolismo y la digestión ayudando a quemar grasa."
+  }
+]
